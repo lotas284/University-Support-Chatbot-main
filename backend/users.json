@@ -1,0 +1,18 @@
+{
+  "Kenix": {
+    "salt": "10de523c56ca4133",
+    "hash": "c65d6a0fbc869f1cccf8c96d69f2495bc88783ae3b3221b7bb757ee95daf9c4c"
+  },
+  "calvin": {
+    "salt": "3649b341bd6e4035",
+    "hash": "cc2d83d7012e2a79480ef9b5dddfa9b35688534554bd106b05688177b087596e"
+  },
+  "Lotas": {
+    "salt": "703393a725394ed1",
+    "hash": "15522459e1b571c13ddb7437582a6f300b1609c4749ed71ed2f5f2118cfbff5e"
+  },
+  "admin": {
+    "salt": "a790cca105e44bfc",
+    "hash": "2e8649ee14620b0ad60e010946b55af72de185bd6c04035ec87fb9f59089e480"
+  }
+}

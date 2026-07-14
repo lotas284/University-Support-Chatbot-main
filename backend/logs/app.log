@@ -1,0 +1,204 @@
+2026-07-02 10:45:52,954 | INFO | Health check called
+2026-07-02 10:46:43,217 | INFO | Question received: hello
+2026-07-02 10:47:18,731 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 10:47:18,735 | INFO | Answer generated: Hello! I'm here to help with any questions or concerns you may have about your s...
+2026-07-02 11:14:38,977 | INFO | Question received: hello
+2026-07-02 11:15:01,513 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 11:15:01,523 | INFO | Answer generated: Hello! How can I assist you today? Is there something specific on your mind that...
+2026-07-02 11:15:41,483 | INFO | Question received: Tell me about Exam Rules
+2026-07-02 11:16:23,360 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 11:16:23,371 | INFO | Answer generated: I'd be happy to help you with your exam-related questions!
+
+Exam rules are in pl...
+2026-07-02 11:21:07,384 | INFO | Question received: opencode
+2026-07-02 11:21:35,100 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 11:21:35,117 | INFO | Answer generated: Thank you for reaching out to me. The term "Opencode" is a bit unclear, but I'll...
+2026-07-02 11:21:39,375 | INFO | Question received: Tell me about Course Registration
+2026-07-02 11:22:13,799 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 11:22:13,804 | INFO | Answer generated: Hi there! I'm happy to help with your course registration questions.
+
+Course reg...
+2026-07-02 11:29:35,577 | INFO | Health check called
+2026-07-02 11:29:37,599 | INFO | Question received: How do I register for courses?
+2026-07-02 11:30:12,252 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 11:30:12,322 | INFO | Answer generated: To register for courses at our university, please follow these steps:
+
+1. Check ...
+2026-07-02 11:30:14,443 | WARNING | Empty question received
+2026-07-02 11:30:16,497 | WARNING | Empty question received
+2026-07-02 12:36:02,104 | INFO | Question received: Tell me about Course Registration
+2026-07-02 12:37:02,988 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 12:37:03,024 | INFO | Answer generated: I'd be happy to help you with course registration.
+
+Course registration is a pro...
+2026-07-02 12:38:41,750 | INFO | Question received: Tell me about Course Registration
+2026-07-02 12:39:24,672 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 12:39:24,683 | INFO | Answer generated: I'd be happy to guide you through the course registration process at our univers...
+2026-07-02 12:45:12,990 | INFO | Health check called
+2026-07-02 12:45:15,033 | INFO | Question received: How do I register for courses?
+2026-07-02 12:46:06,846 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 12:46:06,850 | INFO | Answer generated: I'd be happy to guide you through the course registration process.
+
+To add a new...
+2026-07-02 12:46:08,906 | WARNING | Empty question received
+2026-07-02 12:46:10,945 | WARNING | Empty question received
+2026-07-02 12:48:22,746 | INFO | Health check called
+2026-07-02 12:49:07,384 | INFO | Question received: Tell me about Course Registration
+2026-07-02 12:49:44,102 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 12:49:44,108 | INFO | Answer generated: I'd be happy to assist you with course registration.
+
+Course registration is a p...
+2026-07-02 12:50:19,231 | INFO | Question received: how to cheat
+2026-07-02 12:50:25,470 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 12:50:25,475 | INFO | Answer generated: I'm sorry, that falls outside my area of support. Please contact the relevant un...
+2026-07-02 12:50:59,247 | INFO | Question received: how are you
+2026-07-02 12:51:08,977 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 12:51:08,982 | INFO | Answer generated: I'm doing well, thank you for asking! It's great to connect with students and su...
+2026-07-02 12:51:29,795 | INFO | Question received: what gender are you?
+2026-07-02 12:51:43,569 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 12:51:43,573 | INFO | Answer generated: I'm happy to assist you with your questions about the university services. Howev...
+2026-07-02 12:52:21,135 | INFO | Question received: Tell me about Exam Rules
+2026-07-02 12:53:00,850 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 12:53:00,854 | INFO | Answer generated: I'd be happy to provide information on exam rules for our university.
+
+Exam rule...
+2026-07-02 12:56:07,037 | INFO | Question received: Tell me about University of Dar es salaam
+2026-07-02 12:59:26,097 | INFO | Question received: Tell me about University of Dar es salaam
+2026-07-02 13:00:33,094 | INFO | Question received: Tell me about Library Services
+2026-07-02 13:01:16,993 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 13:01:16,996 | INFO | Answer generated: Thank you for reaching out to our University Support Team. As a student service,...
+2026-07-02 13:04:37,390 | INFO | Question received: Tell me about Javascript
+2026-07-02 13:05:06,916 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 13:05:06,921 | INFO | Answer generated: I'd be happy to assist you with your question about JavaScript.
+
+As a support as...
+2026-07-02 13:06:29,061 | INFO | Question received: Im thinking of having a girlfriend
+2026-07-02 13:06:42,901 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 13:06:42,905 | INFO | Answer generated: I'm happy to assist you with your university-related questions. However, I want ...
+2026-07-02 13:09:36,852 | INFO | Question received: Shkamoo LLM
+2026-07-02 13:10:01,943 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 13:10:01,947 | INFO | Answer generated: I'd be happy to assist you with your query. Here's a step-by-step guide on how t...
+2026-07-02 13:10:34,622 | INFO | Question received: Bonjour
+2026-07-02 13:10:45,008 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 13:10:45,013 | INFO | Answer generated: Bonjour! As a University Student Support Assistant, I'm here to help you with an...
+2026-07-02 13:11:10,408 | INFO | Question received: Je' habit tu
+2026-07-02 13:11:16,446 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 13:11:16,451 | INFO | Answer generated: I'm sorry, that falls outside my area of support. Please contact the relevant un...
+2026-07-02 13:11:51,202 | INFO | Question received: Tell me about Academic Calendar
+2026-07-02 13:12:22,506 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-02 13:12:22,511 | INFO | Answer generated: I'd be happy to assist you with your academic concerns.
+
+The university's academ...
+2026-07-13 00:14:38,214 | INFO | Question received: hello
+2026-07-13 00:18:11,068 | INFO | Question received: hello
+2026-07-13 00:18:35,571 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 00:18:35,583 | INFO | Answer generated: Hi there! As a University Student Support Assistant, my name is Emily, and I'm h...
+2026-07-13 00:19:56,056 | INFO | Question received: Tell me about Exam Rules
+2026-07-13 00:20:19,345 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 00:20:19,350 | INFO | Answer generated: I'd be happy to assist you with exam rules. Here's a summary of the key points:
+...
+2026-07-13 09:45:50,384 | INFO | Question received: Tell me about ICT Support
+2026-07-13 09:46:45,750 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 09:46:45,761 | INFO | Answer generated: Thank you for reaching out to me about your ICT support needs. As a University S...
+2026-07-13 09:49:18,541 | INFO | Question received: Tell me about ICT Support
+2026-07-13 09:49:43,202 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 09:49:43,209 | INFO | Answer generated: Hi there! I'd be happy to help you with your questions about ICT support at the ...
+2026-07-13 09:50:15,129 | INFO | Question received: Tell me about Hostel Application
+2026-07-13 09:50:46,080 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 09:50:46,086 | INFO | Answer generated: Hello! As a University Student Support Assistant, I'd be happy to guide you thro...
+2026-07-13 10:26:52,882 | INFO | Question received: hello
+2026-07-13 10:26:56,133 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 10:34:52,884 | INFO | Question received: Could you help me with course registration
+2026-07-13 10:35:10,065 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 11:01:22,424 | INFO | Question received: Tell me about Exam Rules
+2026-07-13 11:01:44,366 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 11:25:41,702 | INFO | Question received: Tell me about Exam Rules
+2026-07-13 11:26:00,041 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 11:27:13,014 | INFO | Question received: Tell me about Student Conduct
+2026-07-13 11:27:15,763 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 11:28:51,398 | INFO | Question received: Tell me about Academic Calendar
+2026-07-13 11:28:53,795 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 11:30:04,006 | INFO | Question received: I have an NHIF registration issue
+2026-07-13 11:30:06,849 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 11:45:25,108 | INFO | Question received: Tell me about Fee Payment
+2026-07-13 11:45:43,284 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 11:46:49,251 | INFO | Question received: how can i add auth in a website
+2026-07-13 11:46:51,804 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 12:02:39,674 | INFO | Question received: how can i add auth in a website
+2026-07-13 12:02:59,448 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 12:04:01,878 | INFO | Question received: how can i add auth in a website
+2026-07-13 12:04:03,974 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 12:15:30,613 | INFO | Out-of-scope question rejected: how can i add auth in a website
+2026-07-13 12:18:22,971 | INFO | Question received: Tell me about Library Services
+2026-07-13 12:18:41,145 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 12:21:13,539 | INFO | Question received: Tell me about Academic Calendar
+2026-07-13 12:21:16,557 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 12:21:48,555 | INFO | Out-of-scope question rejected: what is java
+2026-07-13 12:23:16,696 | INFO | Out-of-scope question rejected: what is university
+2026-07-13 12:23:34,734 | INFO | Out-of-scope question rejected: can you help me with registartion
+2026-07-13 12:25:13,029 | INFO | Out-of-scope question rejected: registartion
+2026-07-13 12:25:29,512 | INFO | Question received: registration
+2026-07-13 12:25:32,131 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 12:26:19,786 | INFO | Question received: can you help me with registration
+2026-07-13 12:26:22,598 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 12:26:48,581 | INFO | Out-of-scope question rejected: can you help me
+2026-07-13 12:51:22,854 | INFO | Question received: can you help me
+2026-07-13 12:51:48,085 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 12:52:53,845 | INFO | Question received: Tell me about ICT Support
+2026-07-13 12:52:57,037 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 12:53:35,160 | INFO | Question received: what is java
+2026-07-13 12:53:37,765 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 14:23:01,243 | INFO | Question received: Tell me about Library Services
+2026-07-13 14:23:20,436 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 14:32:12,079 | INFO | Question received: Tell me about Hostel Application
+2026-07-13 14:33:05,324 | INFO | Question received: Tell me about Exam Rules
+2026-07-13 14:33:08,372 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 14:35:16,275 | INFO | Question received: Tell me about Hostel Application
+2026-07-13 14:35:19,133 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 14:57:35,732 | INFO | Question received: Tell me about Course Registration
+2026-07-13 14:57:55,451 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 14:59:48,973 | INFO | Question received: Tell me about Exam Rules
+2026-07-13 14:59:51,938 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 15:00:48,138 | INFO | Question received: what is java
+2026-07-13 15:00:51,351 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 15:02:44,074 | INFO | Question received: Tell me about Library Services
+2026-07-13 15:02:47,113 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 15:04:20,924 | INFO | Question received: what is java
+2026-07-13 15:04:23,644 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 15:05:06,211 | INFO | Question received: Tell me about Academic Calendar
+2026-07-13 15:05:09,253 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 15:24:03,090 | INFO | Question received: Tell me about Hostel Application
+2026-07-13 15:24:25,724 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 15:25:11,625 | INFO | Question received: Tell me about Library Services
+2026-07-13 15:25:14,640 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 15:27:31,810 | INFO | Question received: Tell me about Fee Payment
+2026-07-13 15:27:34,928 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 15:43:40,314 | INFO | Question received: Tell me about Exam Rules
+2026-07-13 15:44:02,872 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 15:58:58,950 | INFO | User registered: Kenix
+2026-07-13 15:58:59,036 | INFO | User logged in: Kenix
+2026-07-13 15:59:30,264 | INFO | User logged in: Kenix
+2026-07-13 15:59:45,111 | INFO | Question received: Tell me about Exam Rules
+2026-07-13 16:00:06,896 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 16:04:13,670 | INFO | User registered: calvin
+2026-07-13 16:04:13,878 | INFO | User logged in: calvin
+2026-07-13 16:05:51,128 | INFO | User logged in: calvin
+2026-07-13 16:08:07,646 | INFO | User logged in: calvin
+2026-07-13 20:41:21,510 | INFO | User registered: Lotas
+2026-07-13 20:41:21,527 | INFO | User logged in: Lotas
+2026-07-13 20:41:43,295 | INFO | Question received: Tell me about Exam Rules
+2026-07-13 20:41:52,483 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 20:45:11,297 | INFO | Health check called
+2026-07-13 20:45:13,347 | INFO | Question received: How do I register for courses?
+2026-07-13 20:45:14,185 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 20:48:47,108 | INFO | Question received: Hey is gift Gay?
+2026-07-13 20:48:47,902 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-13 20:49:38,176 | INFO | Health check called
+2026-07-13 20:49:40,249 | INFO | Question received: How do I register for courses?
+2026-07-13 20:49:41,076 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 07:37:43,990 | INFO | User registered: admin
+2026-07-14 07:37:44,118 | INFO | User logged in: admin
+2026-07-14 07:37:54,278 | INFO | Question received: hello
+2026-07-14 07:38:03,783 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 07:38:25,999 | INFO | Question received: i am olarip.
+2026-07-14 07:38:26,894 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
