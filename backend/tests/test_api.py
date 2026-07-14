@@ -106,15 +106,15 @@ def test_ask_valid_question():
             payload = line[6:].strip()
             if not payload:
                 continue
+            if payload == "[DONE]":
+                got_done = True
+                break
             data = json.loads(payload)
             if "token" in data:
                 full_answer += data["token"]
                 token_count += 1
             elif "error" in data:
                 print_result("Stream contains no error", False, data["error"])
-                break
-            elif payload == "[DONE]":
-                got_done = True
                 break
 
         response.close()

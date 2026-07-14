@@ -231,3 +231,10 @@ The university's academ...
 2026-07-14 09:55:34,283 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
 2026-07-14 09:56:15,867 | INFO | Question received: Tell me about Exam Rules
 2026-07-14 09:56:16,989 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 13:39:19,799 | INFO | Health check called
+2026-07-14 13:39:21,946 | INFO | Question received: How do I register for courses?
+2026-07-14 13:39:31,800 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 13:41:19,115 | INFO | User logged in: admin
+2026-07-14 13:41:31,518 | INFO | User logged in: admin
+2026-07-14 13:42:37,393 | INFO | Question received: Tell me about Library Services
+2026-07-14 13:43:12,451 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
