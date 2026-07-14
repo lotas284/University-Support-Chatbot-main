@@ -56,3 +56,44 @@ def delete_chat(username: str, chat_id: str) -> bool:
         _save_chats(chats)
         return True
     return False
+
+
+def get_conversation_context(username: str, current_chat_id: str | None = None, max_messages: int = 30) -> str:
+    chats = _load_chats()
+    user_chats = chats.get(username, {})
+    if not user_chats:
+        return ""
+
+    all_chats = []
+    for cid, data in user_chats.items():
+        if cid == current_chat_id:
+            continue
+        if data.get("messages"):
+            all_chats.append((data.get("timestamp", 0), cid, data["title"], data["messages"]))
+
+    all_chats.sort(key=lambda c: c[0], reverse=True)
+
+    lines = []
+    total = 0
+    for _ts, cid, title, messages in all_chats:
+        recent = messages[-10:]
+        for msg in recent:
+            role = "Student" if msg.get("role") == "user" else "Assistant"
+            content = msg.get("content", "").strip()
+            if content and total < max_messages:
+                lines.append(f"{role}: {content}")
+                total += 1
+        if total >= max_messages:
+            break
+
+    if current_chat_id:
+        current = user_chats.get(current_chat_id)
+        if current and current.get("messages"):
+            for msg in current["messages"][-10:]:
+                role = "Student" if msg.get("role") == "user" else "Assistant"
+                content = msg.get("content", "").strip()
+                if content and total < max_messages:
+                    lines.append(f"{role}: {content}")
+                    total += 1
+
+    return "\n".join(lines)

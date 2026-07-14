@@ -233,7 +233,7 @@ export default function ChatPage({ onNavigateSettings }) {
       const response = await fetch(`${API_URL}/ask`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ question: userMessage.content }),
+        body: JSON.stringify({ question: userMessage.content, chat_id: chatId ? String(chatId) : null, token: token || null }),
       });
 
       if (!response.ok) {

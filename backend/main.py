@@ -11,7 +11,7 @@ from pydantic import BaseModel
 from starlette.responses import StreamingResponse
 
 from auth import authenticate_user, get_user_from_token, logout_user, register_user
-from chat_store import save_chat, get_user_chats, get_chat, delete_chat
+from chat_store import save_chat, get_user_chats, get_chat, delete_chat, get_conversation_context
 from config import APP_HOST, APP_PORT, LOG_FILE, get_system_prompt, set_system_prompt
 from llm_client import ask_llm_stream
 
@@ -47,6 +47,8 @@ app.add_middleware(
 # ── Request models ─────────────────────────────────────────────
 class QuestionRequest(BaseModel):
     question: str
+    chat_id: str | None = None
+    token: str | None = None
 
 class RegisterRequest(BaseModel):
     username: str
@@ -198,11 +200,17 @@ async def ask_question(request: QuestionRequest):
         logger.warning("Empty question received")
         raise HTTPException(status_code=400, detail="Question cannot be empty.")
 
+    conversation_history = ""
+    if request.token:
+        username = get_user_from_token(request.token)
+        if username:
+            conversation_history = get_conversation_context(username, request.chat_id)
+
     logger.info(f"Question received: {question}")
 
     async def event_stream():
         try:
-            async for token in ask_llm_stream(question):
+            async for token in ask_llm_stream(question, conversation_history):
                 yield f"data: {json.dumps({'token': token})}\n\n"
             yield "data: [DONE]\n\n"
         except httpx.ConnectError:

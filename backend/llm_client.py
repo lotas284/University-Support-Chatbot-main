@@ -2,11 +2,12 @@ import json
 import httpx
 from config import OLLAMA_BASE_URL, MODEL_NAME, get_system_prompt
 
-async def ask_llm_stream(question: str):
+async def ask_llm_stream(question: str, conversation_history: str = ""):
     """
     Sends a question to the Ollama API and yields response tokens as they arrive.
     """
-    full_prompt = get_system_prompt().format(question=question)
+    history_block = f"Conversation so far:\n{conversation_history}" if conversation_history else ""
+    full_prompt = get_system_prompt().format(conversation_history=history_block, question=question)
 
     payload = {
         "model": MODEL_NAME,

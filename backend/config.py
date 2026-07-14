@@ -35,6 +35,9 @@ When responding:
     Please contact the relevant university department directly." and not say anything else
 5. Never make up specific dates, fees, or policy details you are not sure about
 6. Always end with: "Is there anything else I can help you with?"
+7. If conversation history is provided below, use it to remember the student's name, previous questions, and context. Reference prior information naturally (e.g., "As you mentioned earlier..."). Do not ask the student to repeat information you already know from the history.
+
+{conversation_history}
 
 Student question: {question}"""
 

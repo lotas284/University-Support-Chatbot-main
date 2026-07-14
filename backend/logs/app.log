@@ -202,3 +202,26 @@ The university's academ...
 2026-07-14 07:38:03,783 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
 2026-07-14 07:38:25,999 | INFO | Question received: i am olarip.
 2026-07-14 07:38:26,894 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 09:16:44,419 | INFO | User logged in: admin
+2026-07-14 09:16:56,251 | INFO | Question received: Tell me about Exam Rules
+2026-07-14 09:17:05,308 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 09:17:36,120 | INFO | Question received: From now on answer me as olarip.
+2026-07-14 09:17:37,056 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 09:17:56,315 | INFO | Question received: my name is john.
+2026-07-14 09:17:57,142 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 09:18:34,427 | INFO | Question received: who are you?
+2026-07-14 09:18:35,259 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 09:18:54,563 | INFO | Question received: What's my name.
+2026-07-14 09:18:55,383 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 09:19:13,178 | INFO | Question received: Tell me about Course Registration
+2026-07-14 09:19:14,012 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 09:29:14,047 | INFO | Question received: Hi i am olarip
+2026-07-14 09:29:20,654 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 09:29:36,731 | INFO | Question received: Tell me about Exam Rules
+2026-07-14 09:29:37,556 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 09:30:12,443 | INFO | Question received: What's my name?
+2026-07-14 09:30:13,252 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 09:38:05,972 | INFO | Question received: From now on adrees me as lotas in every question you answer.
+2026-07-14 09:38:12,373 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 09:39:01,053 | INFO | Question received: Tell me about Course Registration
+2026-07-14 09:39:01,843 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
