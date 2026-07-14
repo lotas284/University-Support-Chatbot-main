@@ -225,3 +225,9 @@ The university's academ...
 2026-07-14 09:38:12,373 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
 2026-07-14 09:39:01,053 | INFO | Question received: Tell me about Course Registration
 2026-07-14 09:39:01,843 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 09:46:45,544 | INFO | Question received: i am studying computer science
+2026-07-14 09:47:06,308 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 09:54:57,703 | INFO | Question received: Hi i am john i am at udsm.
+2026-07-14 09:55:34,283 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-07-14 09:56:15,867 | INFO | Question received: Tell me about Exam Rules
+2026-07-14 09:56:16,989 | INFO | HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
